@@ -6,6 +6,8 @@ Adafruit price: $19.95 (March 2016)
 
 [Adafruit PowerBoost 500 Charger - Rechargeable 5V Lipo USB Boost @ 500mA+](https://www.adafruit.com/product/1944)
 
+[Adafruit Tutorial on PowerBoost 500C](https://learn.adafruit.com/adafruit-powerboost-500-plus-charger/overview)
+
 Adafruit price: $14.95 (March 2016)
 
 [MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
