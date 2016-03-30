@@ -1,0 +1,11 @@
+[Adafruit PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost @ 1A - 1000C](https://www.adafruit.com/products/2465)
+
+Adafruit price: $19.95 (March 2016)
+
+[Adafruit PowerBoost 500 Charger - Rechargeable 5V Lipo USB Boost @ 500mA+](https://www.adafruit.com/product/1944)
+
+Adafruit price: $14.95 (March 2016)
+
+[Adafruit MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
+
+Adafruit price: $3.75 (March 2016) 
