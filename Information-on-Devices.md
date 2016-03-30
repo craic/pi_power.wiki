@@ -6,6 +6,7 @@ Adafruit price: $19.95 (March 2016)
 
 [Adafruit tutorial on PowerBoost 1000C](https://learn.adafruit.com/adafruit-powerboost-1000c-load-share-usb-charge-boost)
 
+***
 
 [Adafruit PowerBoost 500 Charger - Rechargeable 5V Lipo USB Boost @ 500mA+](https://www.adafruit.com/product/1944)
 
@@ -13,11 +14,13 @@ Adafruit price: $14.95 (March 2016)
 
 [Adafruit Tutorial on PowerBoost 500C](https://learn.adafruit.com/adafruit-powerboost-500-plus-charger/overview)
 
-
+***
 
 [MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
 
 Adafruit price: $3.75 (March 2016) 
+
+***
 
 [Lithium Ion Polymer Battery - 3.7v 2500mAh](https://www.adafruit.com/products/328)
 
