@@ -1,4 +1,4 @@
-[LiPoPi](https://github.com/NeonHorizon/lipopi)- by Daniel Bull
+[LiPoPi](https://github.com/NeonHorizon/lipopi) - Daniel Bull
 
 This uses an Adafruit PowerBoost 500C to power up a Raspberry Pi from a switch and shuts down the Pi when the Low Battery pin on the PowerBoost goes low.
 
