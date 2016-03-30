@@ -8,6 +8,11 @@ Adafruit price: $19.95 (March 2016)
 
 Adafruit price: $14.95 (March 2016)
 
-[Adafruit MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
+[MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
 
 Adafruit price: $3.75 (March 2016) 
+
+[Lithium Ion Polymer Battery - 3.7v 2500mAh](https://www.adafruit.com/products/328)
+
+Adafruit price: $14.95
+
