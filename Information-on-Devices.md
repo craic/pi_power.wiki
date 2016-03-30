@@ -1,3 +1,5 @@
+Some of these devices are made exclusively by Adafruit, others are available elsewhere. I am including the Adafruit prices to give you an idea of the costs.
+
 [Adafruit PowerBoost 1000 Charger - Rechargeable 5V Lipo USB Boost @ 1A - 1000C](https://www.adafruit.com/products/2465)
 
 Adafruit price: $19.95 (March 2016)
