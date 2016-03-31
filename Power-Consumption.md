@@ -1,16 +1,30 @@
 How much power does a Raspberry Pi draw? 
 
 That depends on the configuration and on what you are doing with it. Here are a few data points:
+In all these values the system is logged in at a bash prompt. 
 
 Pi Zero - powering a [USB/Ethernet hub](https://www.adafruit.com/products/2992)
 
-390mA
+390 mA
 
 
 Pi Zero - no peripherals
 
-110mA
+110 mA
 
-Pi A+
+Pi A+ - camera module, wi-fi 
 
-[...]
+160 mA
+
+Pi A+ - camera module
+
+80 mA
+
+Pi B - camera module, wi-fi
+
+470 mA
+
+Pi B - camera module
+
+340 mA
+
