@@ -4,14 +4,14 @@ That depends on the configuration and on what you are doing with it.
 
 Here are a few data points - your mileage may vary. In all these values the system is logged in at a bash prompt. 
 
-Pi Zero - powering a [USB/Ethernet hub](https://www.adafruit.com/products/2992)
+Pi Zero
+* no peripherals 110 mA
+* [USB/Ethernet hub](https://www.adafruit.com/products/2992) 390 mA
 
-390 mA
+Pi A+
+* camera module 80 mA
+* camera module, wi-fi 160 mA
 
-
-Pi Zero - no peripherals
-
-110 mA
 
 Pi A+ - camera module, wi-fi 
 
