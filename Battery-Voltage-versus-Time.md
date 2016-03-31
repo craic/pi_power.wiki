@@ -11,4 +11,4 @@ The takeaway from the plot is that the LB voltage is the same as the Battery unt
 
 The Battery voltage decays slowly over the 3 hours shown in this plot, then decays more rapidly in the last final 15 minutes. The Low Battery voltage drops around 10 minutes before the battery voltage drops below the value at which the battery shuts off completely.
 
-What I am unclear about is what input voltage to the Pi is low enough to trigger it to shut down. I need to measure this separately...
+
