@@ -5,3 +5,4 @@ These pages contain experiments, circuit layouts and links to other resources
 
 [Information on Devices](Information-on-Devices) - more info on the devices discussed here
 
+[Pi Power Consumption](https://github.com/craic/pi_power/wiki/Power-Consumption)
