@@ -19,3 +19,6 @@ Pi B - camera module, wi-fi
 Pi 2 B 
 * **220 mA** no peripherals
 * **260 mA** wi-fi
+
+Pi 3 B
+* **270 mA** built-in wi-fi
