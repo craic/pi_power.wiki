@@ -1,3 +1,5 @@
+**Ignore the Blue Line (LB) plot - this plot will be replaced**
+
 Plot of Voltage decay over time for 2000mAh LiPoly battery attached via [PowerBoost 500C](https://www.adafruit.com/product/1944) to Pi Zero.
 
 ![PowerBoost500C voltage versus time](https://github.com/craic/pi_power/blob/master/wiki_images/powerboost500C_voltage_vs_time.png)
