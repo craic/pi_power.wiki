@@ -14,6 +14,8 @@ Adafruit price: $14.95 (March 2016)
 
 [Adafruit Tutorial on PowerBoost 500C](https://learn.adafruit.com/adafruit-powerboost-500-plus-charger/overview)
 
+The 1000C with a USB power supply can power a RasPi and charge the LiPoly battery at the same time. The 500C does not do both at the same time. Therefore I recommend the 1000C.
+
 ***
 
 [MCP3008 - 8-Channel 10-Bit ADC With SPI Interface](https://www.adafruit.com/products/856)
@@ -26,3 +28,4 @@ Adafruit price: $3.75 (March 2016)
 
 Adafruit price: $14.95
 
+A 2500mAh battery is about the minimum size to power a Pi. In the experiments here it powered a Pi Zero for about one hour.
