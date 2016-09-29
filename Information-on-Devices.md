@@ -28,4 +28,4 @@ Adafruit price: $3.75 (March 2016)
 
 Adafruit price: $14.95
 
-A 2500mAh battery is about the minimum size to power a Pi. In the experiments here it powered a Pi Zero for about one hour.
+A 2500mAh battery is about the minimum size to power a Pi. In the experiments here it powered a Pi Zero with a USB/Ethernet adapter for about one hour.
